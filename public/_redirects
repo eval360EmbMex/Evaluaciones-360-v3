@@ -1,0 +1,12 @@
+cat > public/_redirects << 'EOF'
+# Redirect all routes to index.html for SPA routing
+/*    /index.html   200
+
+# API redirects (if needed in the future)
+/api/*  https://tu-api.com/api/:splat  200
+
+# Security redirects
+/admin/*  /  301
+/.env*  /  301
+/config/*  /  301
+EOF
